@@ -15,3 +15,5 @@ Once above is done, everytime you need to sync with this repo,
 # assuming your are on developement branch
 git fetch code4niigata && git merge code4niigata/development
 ```
+
+NOTE: because above command merge this repo's change into your repo's development branch, I don't recommend changing your repo's development branch directly. (to avoid conflict or unknown result)
